@@ -33,6 +33,12 @@ Python · PySpark · Databricks · Delta Lake · Spark SQL · scikit-learn · py
 
 The low precision and elevated false-positive rate are intentionally visible: this is a realistic operational trade-off to investigate, not a metric to hide. These results describe synthetic data only.
 
+## Review workload at the selected threshold
+
+The holdout contained 18,000 synthetic transactions. The selected threshold flagged 2,208 for review. It caught 116 simulated events, produced 2,092 false positives, and missed 98 simulated events.
+
+The 5.3% precision and 54.2% recall apply to this synthetic holdout. The [holdout metrics CSV](data/generated/gold_model_metrics.csv) contains the counts and the threshold used.
+
 ## Why this project exists
 
 The project brings data engineering, reporting automation and model evaluation together in one transaction-risk use case. It demonstrates Python and SQL workflows, data-quality controls, dashboard reporting, threshold trade-offs and a documented human-review process. The [requirements matrix](docs/bank_requirements_matrix.md) retains the original dated research context.

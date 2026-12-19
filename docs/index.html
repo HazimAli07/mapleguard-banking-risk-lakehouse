@@ -3,7 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="MapleGuard is Hazim Ali's privacy-safe banking risk intelligence portfolio project for Winter 2027 co-op recruiting.">
+  <meta name="description" content="MapleGuard is Hazim Ali's synthetic transaction risk case study with a reproducible pipeline, an evaluation report and a review queue.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MapleGuard · Transaction Risk Review">
+  <meta property="og:description" content="Synthetic transaction risk analytics, held-out results and review workload.">
+  <meta property="og:image" content="https://hazimali07.github.io/mapleguard-banking-risk-lakehouse/mapleguard_dashboard_preview.png">
+  <meta property="og:image:alt" content="MapleGuard transaction risk dashboard preview">
+  <meta name="twitter:card" content="summary_large_image">
   <title>MapleGuard | Banking Risk Intelligence by Hazim Ali</title>
   <style>
     :root{--ink:#07182d;--paper:#f5f3ed;--blue:#1769e0;--gold:#e6b84f;--orange:#ef8c3a;--muted:#637184;--line:rgba(7,24,45,.14)}
@@ -28,7 +34,7 @@
       <div class="eyebrow"><i></i>BANKING RISK INTELLIGENCE</div>
       <h1>Built to turn<br><em>risk into action.</em></h1>
       <p class="hero-copy">A privacy-safe Canadian banking lakehouse—designed to show how clean data, explainable analytics, and sharp business storytelling can support better decisions.</p>
-      <div class="hero-actions"><a class="button" href="#system">View the system →</a><p><strong>Hazim Ali</strong><br>Open to Winter 2027 co-op</p></div>
+      <div class="hero-actions"><a class="button" href="#system">View the system →</a><p><strong>Hazim Ali</strong><br>Synthetic transaction risk study</p></div>
       <div class="signal"><div class="signal-head"><span>PORTFOLIO SIGNAL</span><span class="status"><i></i>SYNTHETIC DATA</span></div><div class="signal-line"></div><div class="signal-foot"><span>INGEST</span><span>VALIDATE</span><span>MODEL</span><span>DECIDE</span></div></div>
     </section>
     <div class="strip"><div class="shell ticker"><span>Python</span><span>SQL</span><span>Databricks</span><span>Spark ML</span><span>Risk analytics</span><span>BI storytelling</span></div></div>
@@ -55,16 +61,16 @@
     <section class="content shell">
       <div class="risk-grid">
         <div class="bars" aria-label="Alert rate by channel"><div class="bar"><div class="bar-label"><span>E-commerce</span><b>28.2%</b></div><div class="track"><div class="fill orange" style="width:100%"></div></div></div><div class="bar"><div class="bar-label"><span>Mobile wallet</span><b>12.9%</b></div><div class="track"><div class="fill" style="width:45.7%"></div></div></div><div class="bar"><div class="bar-label"><span>ATM</span><b>6.1%</b></div><div class="track"><div class="fill" style="width:21.6%"></div></div></div><div class="bar"><div class="bar-label"><span>Point of sale</span><b>5.3%</b></div><div class="track"><div class="fill" style="width:18.8%"></div></div></div></div>
-        <div class="risk-copy"><div class="section-label">DESIGNING FOR JUDGMENT</div><h2>Show the signal.<br>Expose the trade-off.</h2><p>High recall can help catch more risky events, but it can also create expensive false positives. MapleGuard surfaces precision, recall, F1, average precision, ROC AUC, and false-positive rate together.</p><div class="quote">“The alert rate is workload—not confirmed fraud.” That distinction stays visible in the dashboard, documentation, and review queue.</div></div>
+        <div class="risk-copy"><div class="section-label">DESIGNING FOR JUDGMENT</div><h2>Show the signal.<br>Expose the trade-off.</h2><p>High recall can help catch more risky events, but it can also create expensive false positives. MapleGuard surfaces precision, recall, F1, average precision, ROC AUC, and false-positive rate together.</p><p>The holdout contained 18,000 synthetic transactions. The selected threshold flagged 2,208 for review. It caught 116 simulated events, produced 2,092 false positives, and missed 98 simulated events.</p><div class="quote">“The alert rate is workload—not confirmed fraud.” That distinction stays visible in the dashboard, documentation, and review queue.</div></div>
       </div>
     </section>
 
     <section class="content shell">
-      <div class="section-label">BUILT FOR THE 2027 BANKING SIGNAL</div>
-      <div class="intro"><h2>Technical depth.<br>Business clarity.</h2><p>The project was shaped by a live scan of Big Six co-op requirements and packages the strongest common themes into one honest case study.</p></div>
+      <div class="section-label">SYSTEM COMPONENTS</div>
+      <div class="intro"><h2>Technical depth.<br>Business clarity.</h2><p>Follow the work from validation and analytical tables through model evaluation and the review queue.</p></div>
       <div class="fit-grid"><article class="fit"><span>DATA</span><h3>Python + SQL + Spark</h3><p>Reproducible generation, quality checks, feature engineering, Delta-style marts, and tested outputs.</p></article><article class="fit"><span>RISK</span><h3>Controls + model quality</h3><p>Event-time holdout, class imbalance, threshold governance, reason codes, and explicit limitations.</p></article><article class="fit"><span>DECISION</span><h3>BI + communication</h3><p>Executive KPIs, diagnostic views, prioritized queue, and plain-language interpretation.</p></article></div>
     </section>
   </main>
-  <footer><div class="shell footer-grid"><div><div class="section-label">WINTER 2027</div><h2>Let’s build<br><em>trusted intelligence.</em></h2></div><div><p><strong>Hazim Ali</strong><br>Artificial Intelligence student at Sheridan College. Open to data, AI, analytics, risk, and technology co-op opportunities.</p><div class="footer-actions"><a class="button" href="https://github.com/HazimAli07/mapleguard-banking-risk-lakehouse" aria-label="Open the MapleGuard GitHub repository">View GitHub →</a><a class="button secondary" href="#top">Back to top ↑</a></div></div></div></footer>
+  <footer><div class="shell footer-grid"><div><div class="section-label">MAPLEGUARD CASE STUDY</div><h2>Let’s build<br><em>trusted intelligence.</em></h2></div><div><p><strong>Hazim Ali</strong><br>Data analytics and applied machine learning portfolio. See the pipeline and its documented holdout results on GitHub.</p><div class="footer-actions"><a class="button" href="https://github.com/HazimAli07/mapleguard-banking-risk-lakehouse" aria-label="Open the MapleGuard GitHub repository">View GitHub →</a><a class="button secondary" href="#top">Back to top ↑</a></div></div></div></footer>
 </body>
 </html>
