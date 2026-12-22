@@ -1,0 +1,221 @@
+{
+  "dataset": "https://www.openml.org/search?type=data&id=1597",
+  "parquet": "https://data.openml.org/datasets/0000/1597/dataset_1597.pq",
+  "sourceRows": 284807,
+  "sourceFraud": 492,
+  "duplicateRows": 1081,
+  "labelConflicts": 0,
+  "rows": 283726,
+  "fraudRows": 473,
+  "splits": {
+    "train": {
+      "rows": 170235,
+      "frauds": 342,
+      "firstSecond": 0,
+      "lastSecond": 120392
+    },
+    "validation": {
+      "rows": 56745,
+      "frauds": 57,
+      "firstSecond": 120393,
+      "lastSecond": 145233
+    },
+    "test": {
+      "rows": 56746,
+      "frauds": 74,
+      "firstSecond": 145234,
+      "lastSecond": 172792
+    }
+  },
+  "evaluation": {
+    "logistic": {
+      "averagePrecision": 0.6945815755808412,
+      "cases": [
+        {
+          "validationRate": 0.05,
+          "validationReviews": 28,
+          "reviews": 41,
+          "trueAlerts": 33,
+          "falseAlerts": 8,
+          "missed": 41
+        },
+        {
+          "validationRate": 0.1,
+          "validationReviews": 57,
+          "reviews": 64,
+          "trueAlerts": 47,
+          "falseAlerts": 17,
+          "missed": 27
+        },
+        {
+          "validationRate": 0.25,
+          "validationReviews": 142,
+          "reviews": 140,
+          "trueAlerts": 60,
+          "falseAlerts": 80,
+          "missed": 14
+        },
+        {
+          "validationRate": 0.5,
+          "validationReviews": 284,
+          "reviews": 286,
+          "trueAlerts": 61,
+          "falseAlerts": 225,
+          "missed": 13
+        },
+        {
+          "validationRate": 1,
+          "validationReviews": 567,
+          "reviews": 520,
+          "trueAlerts": 63,
+          "falseAlerts": 457,
+          "missed": 11
+        },
+        {
+          "validationRate": 2,
+          "validationReviews": 1135,
+          "reviews": 1141,
+          "trueAlerts": 64,
+          "falseAlerts": 1077,
+          "missed": 10
+        }
+      ]
+    },
+    "gradient": {
+      "averagePrecision": 0.7911221319420775,
+      "cases": [
+        {
+          "validationRate": 0.05,
+          "validationReviews": 28,
+          "reviews": 35,
+          "trueAlerts": 35,
+          "falseAlerts": 0,
+          "missed": 39
+        },
+        {
+          "validationRate": 0.1,
+          "validationReviews": 57,
+          "reviews": 65,
+          "trueAlerts": 54,
+          "falseAlerts": 11,
+          "missed": 20
+        },
+        {
+          "validationRate": 0.25,
+          "validationReviews": 142,
+          "reviews": 150,
+          "trueAlerts": 60,
+          "falseAlerts": 90,
+          "missed": 14
+        },
+        {
+          "validationRate": 0.5,
+          "validationReviews": 284,
+          "reviews": 243,
+          "trueAlerts": 63,
+          "falseAlerts": 180,
+          "missed": 11
+        },
+        {
+          "validationRate": 1,
+          "validationReviews": 567,
+          "reviews": 467,
+          "trueAlerts": 65,
+          "falseAlerts": 402,
+          "missed": 9
+        },
+        {
+          "validationRate": 2,
+          "validationReviews": 1135,
+          "reviews": 962,
+          "trueAlerts": 65,
+          "falseAlerts": 897,
+          "missed": 9
+        }
+      ]
+    }
+  },
+  "sha256": "b7efcb35a428bbe22347a05d2437d9177bab07ce61e51214a17bec584ad9496d",
+  "timeline": [
+    [
+      0,
+      7717,
+      25
+    ],
+    [
+      3,
+      4579,
+      30
+    ],
+    [
+      6,
+      10336,
+      31
+    ],
+    [
+      9,
+      24561,
+      60
+    ],
+    [
+      12,
+      23280,
+      31
+    ],
+    [
+      15,
+      23451,
+      40
+    ],
+    [
+      18,
+      25439,
+      25
+    ],
+    [
+      21,
+      24873,
+      30
+    ],
+    [
+      24,
+      7446,
+      39
+    ],
+    [
+      27,
+      4100,
+      21
+    ],
+    [
+      30,
+      11211,
+      10
+    ],
+    [
+      33,
+      24535,
+      17
+    ],
+    [
+      36,
+      23941,
+      26
+    ],
+    [
+      39,
+      25449,
+      36
+    ],
+    [
+      42,
+      23791,
+      40
+    ],
+    [
+      45,
+      19017,
+      12
+    ]
+  ]
+}

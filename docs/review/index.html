@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="A transaction review queue evaluated on real, anonymized ULB and Worldline card transactions.">
+  <meta property="og:title" content="MapleGuard | Payment review benchmark">
+  <meta property="og:image" content="https://hazimali07.github.io/mapleguard-banking-risk-lakehouse/mapleguard_dashboard_preview.png">
+  <title>MapleGuard | Payment review benchmark</title>
+  <link rel="stylesheet" href="review.css">
+  <script src="review.mjs" type="module"></script>
+</head>
+<body>
+  <header class="frame mast">
+    <a href="../" class="brand">MapleGuard</a>
+    <nav aria-label="Main">
+      <a href="#operation">Review workload</a>
+      <a href="#sample">Transaction sample</a>
+      <a href="../">Lakehouse ↗</a>
+    </nav>
+  </header>
+  <main class="frame">
+    <div class="headline">
+      <div><p class="kicker">ULB × Worldline · September 2013</p><h1>Payment Review</h1></div>
+      <p>Set a threshold using the validation sample, then see which fraud labels it catches on the final period and how many reviews it creates.</p>
+    </div>
+    <p id="notice" role="status">Loading the benchmark…</p>
+    <section id="operation" aria-labelledby="operation-title" hidden>
+      <div class="desk">
+        <div class="desk-top">
+          <div><p class="kicker">Validation policy</p><h2 id="operation-title">Review queue</h2></div>
+          <label>Target share of validation payments
+            <select id="rate" aria-label="Target share of validation payments"></select>
+          </label>
+        </div>
+        <dl class="totals">
+          <div><dt>Holdout payments</dt><dd id="holdout"></dd></div>
+          <div><dt>Holdout fraud labels</dt><dd id="positives"></dd></div>
+          <div><dt>Observed prevalence</dt><dd id="prevalence"></dd></div>
+        </dl>
+      </div>
+      <div class="scroll" tabindex="0" role="region" aria-label="Model comparison">
+        <table>
+          <caption>Holdout workload at the selected validation threshold</caption>
+          <thead>
+            <tr><th scope="col">Estimator</th><th scope="col">Reviewed</th><th scope="col">Fraud found</th><th scope="col">False alerts</th><th scope="col">Missed fraud</th><th scope="col">Precision</th><th scope="col">Recall</th></tr>
+          </thead>
+          <tbody id="comparison-rows"></tbody>
+        </table>
+      </div>
+      <div class="alerts" id="alerts" aria-live="polite"></div>
+      <div class="study-footer">
+        <p>Average precision on the holdout <strong id="ap"></strong></p>
+        <a href="evidence.json">Open evidence JSON ↗</a>
+      </div>
+    </section>
+    <section class="sample" id="sample" aria-labelledby="sample-title" hidden>
+      <div>
+        <p class="kicker">Source record</p>
+        <h2 id="sample-title"><span id="source-total"></span> real transactions</h2>
+        <p id="sample-info"></p>
+        <p>Bars show distinct payments in three-hour bins. Select a bin for its exact transaction and fraud counts.</p>
+        <div id="bins" role="group" aria-label="Time bins"></div>
+        <p id="bin-detail" aria-live="polite"></p>
+      </div>
+      <div>
+        <p class="kicker">Chronological split</p>
+        <div id="splits"></div>
+        <p>The original release provides 28 anonymized components and transaction amount. Elapsed time orders the splits. The data span two days and omit account identifiers and label-availability timestamps.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="frame footer">
+    <p>Hazim Ali · Data from the Université Libre de Bruxelles Machine Learning Group and Worldline, accessed via <a href="https://www.openml.org/search?type=data&id=1597">OpenML dataset 1597</a>.</p>
+    <a href="https://github.com/HazimAli07/mapleguard-banking-risk-lakehouse">Source code ↗</a>
+  </footer>
+</body>
+</html>

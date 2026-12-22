@@ -28,20 +28,20 @@
   </style>
 </head>
 <body>
-  <nav class="shell"><a class="wordmark" href="#top"><b>MG</b> MAPLEGUARD</a><a class="nav-cta" href="#proof">See the proof ↘</a></nav>
+  <nav class="shell"><a class="wordmark" href="#top"><b>MG</b> MAPLEGUARD</a><a class="nav-cta" href="review/">Real transaction benchmark ↗</a></nav>
   <main>
     <section class="hero shell" id="top">
       <div class="eyebrow"><i></i>BANKING RISK INTELLIGENCE</div>
-      <h1>Built to turn<br><em>risk into action.</em></h1>
-      <p class="hero-copy">A privacy-safe Canadian banking lakehouse—designed to show how clean data, explainable analytics, and sharp business storytelling can support better decisions.</p>
-      <div class="hero-actions"><a class="button" href="#system">View the system →</a><p><strong>Hazim Ali</strong><br>Synthetic transaction risk study</p></div>
-      <div class="signal"><div class="signal-head"><span>PORTFOLIO SIGNAL</span><span class="status"><i></i>SYNTHETIC DATA</span></div><div class="signal-line"></div><div class="signal-foot"><span>INGEST</span><span>VALIDATE</span><span>MODEL</span><span>DECIDE</span></div></div>
+      <h1>Banking transaction<br><em>risk lakehouse.</em></h1>
+      <p class="hero-copy">A Databricks pipeline that validates transactions, estimates risk and assembles a review queue. The dashboard below uses synthetic data.</p>
+      <div class="hero-actions"><a class="button" href="review/">Review 284,807 real payments →</a><a class="nav-cta" href="#system">Lakehouse architecture ↓</a></div>
+      <div class="signal"><div class="signal-head"><span>LAKEHOUSE WORKFLOW</span><span class="status"><i></i>SYNTHETIC DATA</span></div><div class="signal-line"></div><div class="signal-foot"><span>INGEST</span><span>VALIDATE</span><span>MODEL</span><span>DECIDE</span></div></div>
     </section>
-    <div class="strip"><div class="shell ticker"><span>Python</span><span>SQL</span><span>Databricks</span><span>Spark ML</span><span>Risk analytics</span><span>BI storytelling</span></div></div>
+    <div class="strip"><div class="shell ticker"><span>Python</span><span>SQL</span><span>Databricks</span><span>Spark ML</span><span>Risk analytics</span><span>Dashboard reporting</span></div></div>
 
     <section class="content shell" id="system">
       <div class="section-label">THE OPERATING MODEL</div>
-      <div class="intro"><h2>From raw event<br>to reviewed alert.</h2><p>Every layer exists for a reason: preserve lineage, improve trust, measure the model, and keep a person in the decision loop.</p></div>
+      <div class="intro"><h2>From raw event<br>to reviewed alert.</h2><p>Bronze preserves the source records. Silver validates fields and builds features. Gold publishes the metrics and review queue.</p></div>
       <div class="stages">
         <article class="stage"><span>01</span><h3>Synthetic source</h3><p>60,000 deterministic Canadian transaction events. No customer data.</p></article>
         <article class="stage"><span>02</span><h3>Trusted lakehouse</h3><p>Bronze, Silver, and Gold layers with explicit quality gates.</p></article>
@@ -52,7 +52,7 @@
 
     <section class="dark" id="proof"><div class="content shell">
       <div class="section-label">VALIDATED OUTPUT</div>
-      <div class="intro"><h2>A command centre,<br>not chart decoration.</h2><p>The dashboard is built around five decisions: size the monitored activity, detect movement, find concentration, assess model utility, and prioritize review.</p></div>
+      <div class="intro"><h2>Portfolio dashboard.</h2><p>The dashboard is built around five decisions: size the monitored activity, detect movement, find concentration, assess model utility, and prioritize review.</p></div>
       <div class="metrics"><div class="metric"><b>60K</b><span>Synthetic events</span></div><div class="metric"><b>$7.3M</b><span>Value monitored</span></div><div class="metric"><b>0.798</b><span>Holdout ROC AUC</span></div><div class="metric"><b>54.2%</b><span>Holdout recall</span></div></div>
       <div class="dashboard"><img src="mapleguard_dashboard_preview.png" alt="MapleGuard dashboard with transaction KPIs, weekly risk trend, and risk rates by channel, province, and merchant category"></div>
       <p class="caveat">Public QA preview shown. The interactive Databricks workspace version requires sign-in; this page is the recruiter-facing evidence. All metrics come from deterministic synthetic data and do not claim production performance.</p>
@@ -67,10 +67,10 @@
 
     <section class="content shell">
       <div class="section-label">SYSTEM COMPONENTS</div>
-      <div class="intro"><h2>Technical depth.<br>Business clarity.</h2><p>Follow the work from validation and analytical tables through model evaluation and the review queue.</p></div>
+      <div class="intro"><h2>Source and evidence.</h2><p>Follow the work from validation and analytical tables through model evaluation and the review queue.</p></div>
       <div class="fit-grid"><article class="fit"><span>DATA</span><h3>Python + SQL + Spark</h3><p>Reproducible generation, quality checks, feature engineering, Delta-style marts, and tested outputs.</p></article><article class="fit"><span>RISK</span><h3>Controls + model quality</h3><p>Event-time holdout, class imbalance, threshold governance, reason codes, and explicit limitations.</p></article><article class="fit"><span>DECISION</span><h3>BI + communication</h3><p>Executive KPIs, diagnostic views, prioritized queue, and plain-language interpretation.</p></article></div>
     </section>
   </main>
-  <footer><div class="shell footer-grid"><div><div class="section-label">MAPLEGUARD CASE STUDY</div><h2>Let’s build<br><em>trusted intelligence.</em></h2></div><div><p><strong>Hazim Ali</strong><br>Data analytics and applied machine learning portfolio. See the pipeline and its documented holdout results on GitHub.</p><div class="footer-actions"><a class="button" href="https://github.com/HazimAli07/mapleguard-banking-risk-lakehouse" aria-label="Open the MapleGuard GitHub repository">View GitHub →</a><a class="button secondary" href="#top">Back to top ↑</a></div></div></div></footer>
+  <footer><div class="shell footer-grid"><div><div class="section-label">MAPLEGUARD CASE STUDY</div><h2>MapleGuard<br><em>on GitHub.</em></h2></div><div><p><strong>Hazim Ali</strong><br>Data analytics and applied machine learning portfolio. See the pipeline and its documented holdout results on GitHub.</p><div class="footer-actions"><a class="button" href="https://github.com/HazimAli07/mapleguard-banking-risk-lakehouse" aria-label="Open the MapleGuard GitHub repository">View GitHub →</a><a class="button secondary" href="#top">Back to top ↑</a></div></div></div></footer>
 </body>
 </html>

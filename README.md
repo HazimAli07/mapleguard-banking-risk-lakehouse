@@ -2,19 +2,42 @@
 
 [![Validate MapleGuard](https://github.com/HazimAli07/mapleguard-banking-risk-lakehouse/actions/workflows/ci.yml/badge.svg)](https://github.com/HazimAli07/mapleguard-banking-risk-lakehouse/actions/workflows/ci.yml)
 [![Live case study](https://img.shields.io/badge/Live_case_study-Portfolio-1769e0)](https://hazimali07.github.io/mapleguard-banking-risk-lakehouse/)
-[![Synthetic data](https://img.shields.io/badge/Data-100%25_synthetic-e6b84f)](DATA_NOTICE.md)
+
+MapleGuard is a portfolio project by **Hazim Ali** with two transaction-risk studies.
+
+- [Public payment review benchmark](https://hazimali07.github.io/mapleguard-banking-risk-lakehouse/review/) evaluates review thresholds on **284,807 real anonymized European transactions** from the Université Libre de Bruxelles / Worldline public release.
+- [Synthetic banking lakehouse](https://hazimali07.github.io/mapleguard-banking-risk-lakehouse/) uses generated Canadian transaction data to exercise the Bronze, Silver and Gold pipeline, analyst review queue and Databricks dashboard.
+
+## Public payment review benchmark
+
+The OpenML snapshot contains **492 source fraud labels**. Removing 1,081 exact duplicate rows leaves 283,726 distinct rows and 473 fraud labels. The final chronological holdout includes 56,746 payments and 74 fraud labels. Training and validation follow earlier elapsed times, with transactions at the same timestamp assigned to the same split. Both models use the anonymized components and log-transformed amount.
+
+| Holdout metric | Gradient boosting | Logistic regression |
+| --- | ---: | ---: |
+| Average precision | 79.11% | 69.46% |
+| Fraud found at the 0.25% validation review target | 60 of 74 | 60 of 74 |
+| Actual holdout reviews under that policy | 150 | 140 |
+| False alerts under that policy | 90 | 80 |
+
+The same validation review target can yield different holdout workloads. At 0.25%, both models found the same number of fraud labels and logistic regression needed fewer reviews. The browser exposes six validation targets and reports holdout results for each. The source covers two days and omits account identifiers and label-availability times. [Evaluation data](docs/review/evidence.json) · [Source and usage](DATA_NOTICE.md)
+
+To reproduce the benchmark with Python 3.12 or later:
+
+```bash
+python -m pip install -r requirements-review.txt
+curl --fail --location https://data.openml.org/datasets/0000/1597/dataset_1597.pq -o creditcard.pq
+python scripts/benchmark_public_fraud.py creditcard.pq
+```
+
+## Synthetic banking lakehouse
 
 ![MapleGuard architecture](docs/architecture.svg)
-
-MapleGuard is a banking analytics portfolio project built by **Hazim Ali** using fully synthetic transaction data.
-
-It turns deterministic synthetic Canadian transaction data into governed Bronze, Silver, and Gold data products; trains and evaluates a transparent transaction-risk model; prioritizes a human-review alert queue; and powers an executive Databricks dashboard. The [public case study](https://hazimali07.github.io/mapleguard-banking-risk-lakehouse/) is the recruiter-facing view; the interactive Databricks workspace version requires sign-in.
 
 ## Tools
 
 Python · PySpark · Databricks · Delta Lake · Spark SQL · scikit-learn · pytest · GitHub Actions
 
-> **Responsible-use note:** All records are synthetic. This project is a learning and portfolio demonstration—not a production fraud, credit, or customer-decision system.
+The lakehouse uses generated records. Its outputs demonstrate an analyst review workflow.
 
 ![MapleGuard dashboard preview](docs/mapleguard_dashboard_preview.png)
 
